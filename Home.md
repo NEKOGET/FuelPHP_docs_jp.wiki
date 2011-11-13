@@ -13,7 +13,5 @@
 1. 作業中 general/classes.html
 
 ■ HTML
-
-Githubにコミットしているモノの最新を、とりあえず下記のURLで見れるようにしました。
-
-http://press.nekoget.com/fuelphp_doc/index.html
+* Githubにコミットしているモノの最新を、とりあえず下記のURLで見れるようにしました。
+* http://press.nekoget.com/fuelphp_doc/index.html
