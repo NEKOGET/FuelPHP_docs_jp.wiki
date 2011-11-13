@@ -1,1 +1,3 @@
-Welcome to the FuelPHP_docs_jp wiki!
+English -> Japanese
+
+index.html　Working state
