@@ -1,5 +1,4 @@
-■ English -> Japanese
-
+## ■ English -> Japanese
 1. 作業中 contribute.html
 1. 未翻訳 credits.html
 1. 作業中 index.html　(うまく訳せないところがまだ残ってる)
@@ -14,6 +13,6 @@
 1. 未翻訳 general/coding_standards.html
 1. 作業中 general/views.html
 
-■ HTML
+## ■ HTML
 * Githubにコミットしているモノの最新を、とりあえず下記のURLで見れるようにしました。
 * http://press.nekoget.com/fuelphp_doc/index.html
