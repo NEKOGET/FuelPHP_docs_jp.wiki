@@ -1,4 +1,5 @@
-English -> Japanese
+
+■ English -> Japanese
 
 1. 未翻訳 contribute.html
 1. 未翻訳 credits.html
@@ -11,3 +12,6 @@ English -> Japanese
 1. 未翻訳 classes/asset.html
 1. 未翻訳 general/404.html
 1. 作業中 general/classes.html
+
+■ Githubにコミットしているモノの最新を、とりあえず下記のURLで見れるようにしました。
+http://press.nekoget.com/fuelphp_doc/index.html
