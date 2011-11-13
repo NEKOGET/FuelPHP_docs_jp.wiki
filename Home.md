@@ -1,0 +1,1 @@
+Welcome to the FuelPHP_docs_jp wiki!
