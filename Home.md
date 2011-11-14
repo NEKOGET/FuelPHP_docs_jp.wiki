@@ -1,7 +1,7 @@
 ## ■ English -> Japanese
 1. 作業中 contribute.html
 1. 未翻訳 credits.html
-1. 作業中 index.html　(うまく訳せないところがまだ残ってる)
+1. 済 index.html　
 1. 未翻訳 license.html
 1. 作業中 requirements.html (残りは私の英語力では無理なので、誰かお願いします)
 1. 未翻訳 todo.html
