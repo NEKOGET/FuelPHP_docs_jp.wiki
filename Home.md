@@ -1,5 +1,5 @@
 ## ■ English -> Japanese
-1. 作業中 contribute.html
+1. 作業中 contribute.html (途中)
 1. 未翻訳 credits.html
 1. 済 index.html　
 1. 未翻訳 license.html
