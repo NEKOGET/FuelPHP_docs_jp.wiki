@@ -1,20 +1,23 @@
 ## ■ English -> Japanese
+
 1. 作業中 contribute.html 
 1. 未翻訳 credits.html
-1. 済 index.html　
+1. 済     index.html　
 1. 未翻訳 license.html
 1. 未翻訳 requirements.html
 1. 未翻訳 todo.html
-1. 済 assets/js/combined.js
+1. 済     assets/js/combined.js
 1. 未翻訳 classes/arr.html
 1. 未翻訳 classes/asset.html
 1. 未翻訳 general/404.html
 1. 作業中 general/classes.html
-1. 未翻訳 general/coding_standards.html
+1. 済     general/coding_standard.html
+1. 済     general/configuration.html
+1. 済     general/constants.html
 1. 作業中 general/views.html
-1. 済 installation/download.html
-1. 済 installation/instructions.html
-1. 済 installation/troubleshooting.html
+1. 済     installation/download.html
+1. 済     installation/instructions.html
+1. 済     installation/troubleshooting.html
 
 ## ■ HTML
 * Githubにコミットしているモノの最新を、とりあえず下記のURLで見れるようにしました。
