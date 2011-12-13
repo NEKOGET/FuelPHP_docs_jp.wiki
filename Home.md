@@ -1,3 +1,5 @@
+* [[日本語訳の揺れ]]
+
 ## ■ English -> Japanese
 
 1. 作業中 contribute.html 
