@@ -14,7 +14,7 @@
 1. 済     general/coding_standard.html
 1. 済     general/configuration.html
 1. 済     general/constants.html
-1. 作業中 general/security.html
+1. 済     general/security.html
 1. 作業中 general/views.html
 1. 済     installation/download.html
 1. 済     installation/instructions.html
