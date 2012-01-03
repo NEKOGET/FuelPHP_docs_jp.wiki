@@ -25,6 +25,7 @@
 1. 作業中 packages/email/introduction.html
 1. 作業中 classes/html.html
 1. 作業中 classes/request.html
+1. 作業中 classes/fuel.html
 
 ## ■ HTML
 * Githubにコミットしているモノの最新を、とりあえず下記のURLで見れるようにしました。
