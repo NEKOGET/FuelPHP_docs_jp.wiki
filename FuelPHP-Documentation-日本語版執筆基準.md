@@ -19,4 +19,20 @@
 
 * php.net の PHP マニュアル http://php.net/manual/ja/ の訳語に合わせる。
 
+### グロッサリー
+
+最新のグロッサリーは [Crowdin](http://crowdin.net/project/fuel-docs/ja) にあります。
+
+* namespace → 名前空間
+* requirements → 要件
+* array → 配列 (キーワードとして使用されているところでは array)
+* parameters → パラメータ
+* static → 静的
+* returns → 返り値
+* example → 例
+* browser → ブラウザ
+* request → リクエスト (HTTP リクエストの場合)
+* default → デフォルト
+* note → 注意
+
 [[日本語訳の揺れ]] 参照
