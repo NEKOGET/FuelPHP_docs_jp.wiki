@@ -23,16 +23,18 @@
 
 最新のグロッサリーは [Crowdin](http://crowdin.net/project/fuel-docs/ja) にあります。
 
-* namespace → 名前空間
-* requirements → 要件
-* array → 配列 (キーワードとして使用されているところでは array)
-* parameters → パラメータ
-* static → 静的
-* returns → 返り値
-* example → 例
-* browser → ブラウザ
-* request → リクエスト (HTTP リクエストの場合)
-* default → デフォルト
-* note → 注意
+* namespace -> 名前空間
+* requirements -> 要件
+* array -> 配列 (キーワードとして使用されているところでは array)
+* parameters -> パラメータ
+* static -> 静的
+* returns -> 返り値
+* example -> 例
+* browser -> ブラウザ
+* request -> リクエスト (HTTP リクエストの場合)
+* default -> デフォルト
+* note -> 注意
+* folder -> フォルダ
+* usage -> 使用法
 
 [[日本語訳の揺れ]] 参照
