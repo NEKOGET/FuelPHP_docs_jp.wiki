@@ -5,7 +5,7 @@
 
 未翻訳
 
-1. general/controllers/template.html
+1. 済み general/controllers/template.html
 1. general/mvc.html
 1. general/migrations.html
 1. general/views.html
