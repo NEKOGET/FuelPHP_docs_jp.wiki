@@ -3,7 +3,9 @@
 
 ## ■ English -> Japanese
 
-未翻訳
+### 未翻訳
+
+「FuelPHP」セクション
 
 1. 済み general/controllers/template.html
 1. general/mvc.html
