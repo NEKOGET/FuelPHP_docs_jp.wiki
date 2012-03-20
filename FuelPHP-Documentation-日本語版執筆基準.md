@@ -25,8 +25,6 @@
 
 ### グロッサリー
 
-最新のグロッサリーは [Crowdin](http://crowdin.net/project/fuel-docs/ja) にあります。
-
 * namespace -> 名前空間
 * requirements -> 要件
 * array -> 配列 (キーワードとして使用されているところでは array)
