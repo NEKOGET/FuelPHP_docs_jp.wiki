@@ -11,7 +11,7 @@
 1. 済み general/mvc.html
 1. general/migrations.html
 1. 済み general/views.html
-1. general/viewmodels.html
+1. 済み general/viewmodels.html
 1. general/packages.html
 1. general/profiling.html
 
