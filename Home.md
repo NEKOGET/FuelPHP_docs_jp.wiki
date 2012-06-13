@@ -3,8 +3,20 @@
 
 ## ■ English -> Japanese
 
-### 未翻訳
+### 翻訳して欲しいもの
+1. http://press.nekoget.com/fuelphp_doc/classes/config.html
+1. http://press.nekoget.com/fuelphp_doc/classes/database/dbutil.html
+1. http://press.nekoget.com/fuelphp_doc/classes/database/introduction.html
+1. http://press.nekoget.com/fuelphp_doc/classes/database/qb.html
+1. http://press.nekoget.com/fuelphp_doc/classes/database/usage.html#binding
+1. http://press.nekoget.com/fuelphp_doc/classes/date.html
+1. http://press.nekoget.com/fuelphp_doc/classes/format.html
+1. http://press.nekoget.com/fuelphp_doc/classes/str.html
+1. http://press.nekoget.com/fuelphp_doc/classes/validation/validation.html#rules
+1. http://press.nekoget.com/fuelphp_doc/general/hmvc.html
+1. http://press.nekoget.com/fuelphp_doc/packages/oil/generate.html#migrations
 
+### 未翻訳
 「FuelPHP」セクション
 
 1. 済み general/controllers/template.html
@@ -25,4 +37,5 @@
 
 ## ■ HTML
 * GitHub にコミットしているモノの最新を、とりあえず下記の URL で見れるようにしました。
-* http://press.nekoget.com/fuelphp_doc/
+* バージョン 1.3 http://press.nekoget.com/fuelphp_doc/
+* バージョン 1.2 http://press.nekoget.com/fuelphp_doc_1.2/
