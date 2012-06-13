@@ -36,6 +36,6 @@
 1. 作業中 classes/fuel.html
 
 ## ■ HTML
-* GitHub にコミットしているモノの最新を、とりあえず下記の URL で見れるようにしました。
+GitHub にコミットしているモノの最新を、とりあえず下記の URL で見れるようにしました。
 * バージョン 1.3 http://press.nekoget.com/fuelphp_doc/
 * バージョン 1.2 http://press.nekoget.com/fuelphp_doc_1.2/
