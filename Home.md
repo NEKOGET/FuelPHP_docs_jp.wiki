@@ -4,8 +4,8 @@
 ## ■ English -> Japanese
 
 ### 翻訳して欲しいもの
-1. http://press.nekoget.com/fuelphp_doc/classes/config.html
-1. http://press.nekoget.com/fuelphp_doc/classes/database/dbutil.html
+1. http://press.nekoget.com/fuelphp_doc/classes/config.html 済み
+1. http://press.nekoget.com/fuelphp_doc/classes/database/dbutil.html 済み
 1. http://press.nekoget.com/fuelphp_doc/classes/database/introduction.html
 1. http://press.nekoget.com/fuelphp_doc/classes/database/qb.html
 1. http://press.nekoget.com/fuelphp_doc/classes/database/usage.html#binding
