@@ -13,10 +13,11 @@
 1. http://press.nekoget.com/fuelphp_doc_1.2/classes/format.html
 1. http://press.nekoget.com/fuelphp_doc_1.2/classes/str.html
 1. http://press.nekoget.com/fuelphp_doc_1.2/classes/validation/validation.html#rules
-1. http://press.nekoget.com/fuelphp_doc_1.2/general/hmvc.html
-1. http://press.nekoget.com/fuelphp_doc_1.2/packages/oil/generate.html#migrations
 1. http://press.nekoget.com/fuelphp_doc_1.2/classes/model_crud/introduction.html
 1. http://press.nekoget.com/fuelphp_doc_1.2/classes/model_crud/methods.html
+1. http://press.nekoget.com/fuelphp_doc_1.2/general/hmvc.html
+1. http://press.nekoget.com/fuelphp_doc_1.2/packages/oil/generate.html#migrations
+1. http://press.nekoget.com/fuelphp_doc_1.2/packages/auth/simpleauth/intro.html#/database
 
 ### 未翻訳
 「FuelPHP」セクション
