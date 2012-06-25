@@ -4,17 +4,19 @@
 ## ■ English -> Japanese
 
 ### 翻訳して欲しいもの
-1. http://press.nekoget.com/fuelphp_doc/classes/config.html 済み
-1. http://press.nekoget.com/fuelphp_doc/classes/database/dbutil.html 済み
-1. http://press.nekoget.com/fuelphp_doc/classes/database/introduction.html
-1. http://press.nekoget.com/fuelphp_doc/classes/database/qb.html
-1. http://press.nekoget.com/fuelphp_doc/classes/database/usage.html#binding
-1. http://press.nekoget.com/fuelphp_doc/classes/date.html
-1. http://press.nekoget.com/fuelphp_doc/classes/format.html
-1. http://press.nekoget.com/fuelphp_doc/classes/str.html
-1. http://press.nekoget.com/fuelphp_doc/classes/validation/validation.html#rules
-1. http://press.nekoget.com/fuelphp_doc/general/hmvc.html
-1. http://press.nekoget.com/fuelphp_doc/packages/oil/generate.html#migrations
+1. http://press.nekoget.com/fuelphp_doc_1.2/classes/config.html 済み
+1. http://press.nekoget.com/fuelphp_doc_1.2/classes/database/dbutil.html 済み
+1. http://press.nekoget.com/fuelphp_doc_1.2/classes/database/introduction.html
+1. http://press.nekoget.com/fuelphp_doc_1.2/classes/database/qb.html
+1. http://press.nekoget.com/fuelphp_doc_1.2/classes/database/usage.html#binding
+1. http://press.nekoget.com/fuelphp_doc_1.2/classes/date.html
+1. http://press.nekoget.com/fuelphp_doc_1.2/classes/format.html
+1. http://press.nekoget.com/fuelphp_doc_1.2/classes/str.html
+1. http://press.nekoget.com/fuelphp_doc_1.2/classes/validation/validation.html#rules
+1. http://press.nekoget.com/fuelphp_doc_1.2/general/hmvc.html
+1. http://press.nekoget.com/fuelphp_doc_1.2/packages/oil/generate.html#migrations
+1. http://press.nekoget.com/fuelphp_doc_1.2/classes/model_crud/introduction.html
+1. http://press.nekoget.com/fuelphp_doc_1.2/classes/model_crud/methods.html
 
 ### 未翻訳
 「FuelPHP」セクション
