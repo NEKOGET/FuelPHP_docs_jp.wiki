@@ -19,6 +19,7 @@
 1. http://press.nekoget.com/fuelphp_doc_1.2/packages/oil/generate.html#migrations
 1. http://press.nekoget.com/fuelphp_doc_1.2/packages/auth/simpleauth/intro.html#/database
 1. http://press.nekoget.com/fuelphp_doc_1.2/packages/auth/drivers.html
+1. http://press.nekoget.com/fuelphp_doc_1.2/packages/orm/crud.html
 
 ### 未翻訳
 「FuelPHP」セクション
