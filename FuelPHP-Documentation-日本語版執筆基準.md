@@ -41,10 +41,10 @@
 * web -> Web
 * we -> 私たち
 * requirement -> 要件
-* parameter -> パラメータ
 * Fuel -> Fuel
 * user -> ユーザ
 * webserver -> Web サーバ
 * encoding -> エンコーディング
+* introduction -> はじめに
 
 [[日本語訳の揺れ]] 参照
