@@ -22,7 +22,7 @@
 
 ## 訳語
 
-* php.net の PHP マニュアル http://php.net/manual/ja/ の訳語に合わせる。
+* 原則として、php.net の PHP マニュアル http://php.net/manual/ja/ の訳語に合わせる。
 
 ### グロッサリー
 
