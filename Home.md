@@ -12,8 +12,10 @@
 
 ### HTML
 
-* バージョン 1.6 http://fuelphp.jp/docs/1.6/
-* バージョン 1.5 http://fuelphp.jp/docs/1.5/
-* バージョン 1.4 http://fuelphp.jp/docs/1.4/
-* バージョン 1.3 http://press.nekoget.com/fuelphp_doc/
-* バージョン 1.2 http://press.nekoget.com/fuelphp_doc_1.2/
+バージョン | URL
+---------|------------------------------------------
+1.6      | http://fuelphp.jp/docs/1.6/
+1.5      | http://fuelphp.jp/docs/1.5/
+1.4      | http://fuelphp.jp/docs/1.4/
+1.3      | http://press.nekoget.com/fuelphp_doc/
+1.2      | http://press.nekoget.com/fuelphp_doc_1.2/
