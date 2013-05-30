@@ -47,5 +47,6 @@
 * webserver -> Web サーバ
 * encoding -> エンコーディング
 * introduction -> はじめに
+* prefix -> プレフィックス
 
 [[日本語訳の揺れ]] 参照
