@@ -48,5 +48,8 @@
 * encoding -> エンコーディング
 * introduction -> はじめに
 * prefix -> プレフィックス
+* permission -> パーミッション
+* action -> アクション
+* role -> ロール
 
 [[日本語訳の揺れ]] 参照
