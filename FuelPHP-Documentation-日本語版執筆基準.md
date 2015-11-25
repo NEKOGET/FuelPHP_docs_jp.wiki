@@ -51,5 +51,6 @@
 * permission -> パーミッション
 * action -> アクション
 * role -> ロール
+* filter -> フィルタ
 
 [[日本語訳の揺れ]] 参照
